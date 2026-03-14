@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 350" fill="none">
+  <!-- Upper chat bubble (larger) -->
+  <path d="M120 30 Q280 10 380 80 Q400 120 360 180 L200 320 Q180 340 160 320 L80 220 Q40 160 60 100 Q80 50 120 30 Z" fill="#b3e5fc" stroke="#81d4fa" stroke-width="2"/>
+  <line x1="100" y1="90" x2="320" y2="90" stroke="#fff" stroke-width="4"/>
+  <line x1="100" y1="115" x2="280" y2="115" stroke="#fff" stroke-width="4"/>
+  
+  <!-- Lower chat bubble (smaller, behind) -->
+  <path d="M50 160 Q180 130 280 200 Q320 230 290 270 L120 340 Q90 350 70 330 L30 240 Q0 200 20 170 Q50 140 50 160 Z" fill="#b3e5fc" stroke="#81d4fa" stroke-width="2"/>
+  <line x1="70" y1="210" x2="250" y2="210" stroke="#fff" stroke-width="3"/>
+  <line x1="70" y1="230" x2="220" y2="230" stroke="#fff" stroke-width="3"/>
+  
+  <!-- Left figure - male with yellow phone -->
+  <ellipse cx="140" cy="260" rx="25" ry="20" fill="#5d4037"/>
+  <path d="M115 255 L120 240 L125 248 L130 238 L135 246 L140 235 L150 240 L160 235 L165 245 L165 260 Z" fill="#5d4037"/>
+  <path d="M100 265 L115 270 L125 268 L135 272 L150 268 L165 272 L175 268 L180 278 L175 285 L160 282 L140 285 L120 282 L100 278 Z" fill="#fff"/>
+  <rect x="115" y="250" width="50" height="55" fill="#90c694"/>
+  <rect x="120" y="255" width="40" height="45" fill="#a5d6a7"/>
+  <rect x="118" y="252" width="14" height="22" rx="2" fill="#fff"/>
+  <rect x="120" y="255" width="10" height="16" rx="1" fill="#ffc107"/>
+  <circle cx="109" cy="263" r="2" fill="#333"/>
+  <!-- Hashtag icon near left figure -->
+  <rect x="85" y="230" width="22" height="22" rx="4" fill="#90c694"/>
+  <text x="90" y="247" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#fff">#</text>
+  
+  <!-- Right figure - female sitting on chat bubble, white top, blue pants -->
+  <ellipse cx="350" cy="120" rx="22" ry="18" fill="#5d4037"/>
+  <path d="M328 118 L340 105 L352 115 L365 108 L375 118 L378 135 L370 145 L355 140 L340 145 L325 140 Z" fill="#5d4037"/>
+  <path d="M325 145 L340 142 L355 146 L368 142 L378 150 L380 168 L372 182 L355 188 L338 185 L322 178 L318 162 Z" fill="#fff"/>
+  <path d="M318 178 L332 185 L348 182 L362 188 L375 178 L378 200 L368 215 L350 220 L332 218 L318 205 Z" fill="#5c6bc0"/>
+  <rect x="358" y="155" width="14" height="22" rx="2" fill="#fff"/>
+  <rect x="360" y="158" width="10" height="16" rx="1" fill="#ff9800"/>
+  <circle cx="364" cy="165" r="2" fill="#333"/>
+  <!-- Heart icon -->
+  <path d="M393 105 C393 98 388 93 385 96 C382 99 382 104 385 108 C388 112 393 115 393 115 C393 115 398 112 401 108 C404 104 404 99 401 96 C398 93 393 98 393 105 Z" fill="#f44336"/>
+  <!-- Hashtag icon near right figure -->
+  <rect x="398" y="108" width="22" height="22" rx="4" fill="#90c694"/>
+  <text x="403" y="125" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#fff">#</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 400" fill="none">
+  <defs>
+    <linearGradient id="cloud1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c8e6c9"/>
+      <stop offset="100%" style="stop-color:#a5d6a7"/>
+    </linearGradient>
+    <linearGradient id="cloud2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#b3e5fc"/>
+      <stop offset="100%" style="stop-color:#81d4fa"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Abstract background shapes -->
+  <ellipse cx="80" cy="120" rx="60" ry="50" fill="url(#cloud1)" opacity="0.8"/>
+  <ellipse cx="350" cy="80" rx="50" ry="45" fill="url(#cloud2)" opacity="0.7"/>
+  <path d="M350 250 Q400 220 420 260 Q440 300 400 330 Q360 360 320 320 Z" fill="#c8e6c9" opacity="0.6"/>
+  <path d="M50 280 Q90 250 120 290 Q150 330 100 360 Q50 390 30 340 Z" fill="#b3e5fc" opacity="0.5"/>
+  
+  <!-- Dark blue speech bubble with ellipsis -->
+  <path d="M120 40 Q160 20 200 35 Q220 45 215 70 L200 85 L170 80 L160 95 L140 90 L130 110 Q110 120 90 100 Q70 85 85 60 Q100 45 120 40 Z" fill="#1a365d"/>
+  <circle cx="135" cy="68" r="4" fill="#fff"/>
+  <circle cx="150" cy="68" r="4" fill="#fff"/>
+  <circle cx="165" cy="68" r="4" fill="#fff"/>
+  
+  <!-- Dark blue leaf shape -->
+  <path d="M410 150 Q430 130 425 160 Q420 190 400 200 Q380 210 395 175 Q410 150 410 150 Z" fill="#1a365d"/>
+  
+  <!-- Light grey block on ground -->
+  <rect x="180" y="340" width="40" height="20" rx="4" fill="#e0e0e0"/>
+  
+  <!-- Smartphone -->
+  <rect x="175" y="90" width="100" height="200" rx="12" fill="#e8e8e8"/>
+  <rect x="182" y="100" width="86" height="180" rx="6" fill="#f5f5f5"/>
+  
+  <!-- Checklist items on screen -->
+  <rect x="192" y="115" width="66" height="35" rx="4" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="202" y="138" font-family="Arial,sans-serif" font-size="11" fill="#9e9e9e">Task placeholder</text>
+  <circle cx="258" cy="132" r="10" fill="#33C683"/>
+  <path d="M254 132 L257 136 L262 129" stroke="#fff" stroke-width="2" fill="none"/>
+  
+  <rect x="192" y="158" width="66" height="35" rx="4" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="202" y="181" font-family="Arial,sans-serif" font-size="11" fill="#9e9e9e">Task placeholder</text>
+  <circle cx="258" cy="175" r="10" fill="#33C683"/>
+  <path d="M254 175 L257 179 L262 172" stroke="#fff" stroke-width="2" fill="none"/>
+  
+  <rect x="192" y="201" width="66" height="35" rx="4" fill="#fff" stroke="#e0e0e0" stroke-width="1"/>
+  <text x="202" y="224" font-family="Arial,sans-serif" font-size="11" fill="#9e9e9e">In progress...</text>
+  
+  <!-- Left figure - female kneeling, green top, purple pants -->
+  <path d="M130 280 L145 270 L160 278 L175 272 L185 280 L188 310 L178 340 L160 345 L145 340 L132 335 L125 310 Z" fill="#5d4037"/>
+  <ellipse cx="155" cy="265" rx="22" ry="18" fill="#5d4037"/>
+  <circle cx="155" cy="248" r="12" fill="#3e2723"/>
+  <path d="M133 268 L148 258 L163 266 L178 260 L190 268 L195 295 L185 315 L168 318 L151 315 L138 305 Z" fill="#5d4037"/>
+  <path d="M140 275 L155 268 L170 275 L178 268 L185 278 L188 300 L180 320 L165 325 L150 322 L138 310 Z" fill="#90c694"/>
+  <path d="M138 310 L152 318 L168 315 L182 320 L188 340 L178 355 L162 358 L146 352 L132 340 Z" fill="#9c27b0"/>
+  <rect x="145" y="240" width="25" height="45" rx="2" fill="#fff"/>
+  <rect x="148" y="243" width="19" height="38" rx="1" fill="#f5f5f5"/>
+  
+  <!-- Right figure - male standing, purple top, dark grey pants -->
+  <path d="M305 280 L320 270 L335 278 L350 272 L362 280 L368 305 L365 340 L355 355 L338 358 L322 352 L308 340 L302 310 Z" fill="#5d4037"/>
+  <ellipse cx="335" cy="258" rx="22" ry="18" fill="#5d4037"/>
+  <path d="M313 272 L328 265 L343 272 L358 267 L370 275 L375 298 L368 318 L352 322 L335 318 L318 315 Z" fill="#5d4037"/>
+  <path d="M315 275 L330 268 L345 275 L358 270 L368 278 L372 300 L366 318 L350 322 L334 320 L318 315 Z" fill="#7e57c2"/>
+  <path d="M318 318 L332 325 L348 322 L362 327 L368 348 L358 358 L342 358 L326 352 L314 340 Z" fill="#616161"/>
+  <!-- Green checkmark circle in hand -->
+  <circle cx="368" cy="220" r="22" fill="#33C683"/>
+  <path d="M358 220 L363 226 L378 210" stroke="#fff" stroke-width="3" fill="none"/>
+</svg>

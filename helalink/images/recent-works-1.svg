@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffd4c4"/>
+      <stop offset="100%" style="stop-color:#ffb8a8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" fill="url(#bg1)"/>
+  <!-- Clipboard -->
+  <rect x="30" y="80" width="50" height="65" rx="4" fill="#8B4513"/>
+  <rect x="35" y="85" width="40" height="50" rx="2" fill="#fff"/>
+  <rect x="55" y="75" width="20" height="12" rx="2" fill="#8B4513"/>
+  <text x="50" y="115" font-family="Arial Black,sans-serif" font-size="24" font-weight="bold" fill="#e67e22">M</text>
+  <!-- Rolled poster -->
+  <ellipse cx="120" cy="200" rx="25" ry="8" fill="#8B4513"/>
+  <rect x="95" y="100" width="50" height="100" fill="#f5deb3"/>
+  <rect x="100" y="105" width="40" height="90" fill="#f5deb3"/>
+  <text x="108" y="150" font-family="Arial Black,sans-serif" font-size="18" font-weight="bold" fill="#e67e22">M</text>
+  <!-- Phone -->
+  <rect x="170" y="90" width="45" height="85" rx="6" fill="#fff"/>
+  <rect x="175" y="100" width="35" height="60" rx="2" fill="#7fc8e8"/>
+  <text x="182" y="135" font-family="Arial Black,sans-serif" font-size="16" font-weight="bold" fill="#fff">M</text>
+  <!-- Box -->
+  <rect x="240" y="150" width="35" height="35" fill="#fff" stroke="#e67e22" stroke-width="2"/>
+  <text x="249" y="172" font-family="Arial Black,sans-serif" font-size="12" font-weight="bold" fill="#e67e22">M</text>
+  <!-- Tape -->
+  <circle cx="260" cy="100" r="20" fill="#e8e8e8"/>
+  <circle cx="260" cy="100" r="12" fill="#fff"/>
+  <text x="252" y="106" font-family="Arial,sans-serif" font-size="10" fill="#e67e22">M</text>
+  <!-- Coffee cup -->
+  <path d="M300 170 L305 140 L330 140 L335 170 Z" fill="#fff"/>
+  <ellipse cx="317" cy="170" rx="17" ry="4" fill="#8B4513"/>
+  <text x="308" y="158" font-family="Arial Black,sans-serif" font-size="14" font-weight="bold" fill="#e67e22">M</text>
+  <!-- Business cards -->
+  <rect x="50" y="180" width="55" height="35" rx="2" fill="#fff"/>
+  <rect x="55" y="185" width="45" height="25" rx="1" fill="#fff"/>
+  <text x="62" y="202" font-family="Arial Black,sans-serif" font-size="10" font-weight="bold" fill="#e67e22">M</text>
+  <!-- Envelope -->
+  <path d="M130 210 L155 230 L180 210 L155 195 Z" fill="#e67e22"/>
+  <text x="148" y="218" font-family="Arial Black,sans-serif" font-size="12" font-weight="bold" fill="#fff">M</text>
+  <!-- Post card -->
+  <rect x="220" y="200" width="60" height="45" rx="2" fill="#fff"/>
+  <text x="238" y="225" font-family="Arial,sans-serif" font-size="11" fill="#333">Post Card</text>
+  <text x="245" y="238" font-family="Arial Black,sans-serif" font-size="14" font-weight="bold" fill="#e67e22">M</text>
+</svg>
